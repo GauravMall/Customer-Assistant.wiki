@@ -1,2 +1,2 @@
 Το Λογισμικό της οθόνης TFT/LCD θα εξηγηθεί εδώ. 
-### [Construction]
+### [Under Construction]
